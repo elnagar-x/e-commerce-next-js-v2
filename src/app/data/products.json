@@ -1,0 +1,342 @@
+{
+  "products": [
+    {
+      "id": "p1",
+      "name_en": "Basic Tee",
+      "name_ar": "تيشيرت أساسي",
+      "price": 19.99,
+      "category": "apparel",
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80",
+      "description_en": "Soft cotton everyday tee.",
+      "description_ar": "تيشيرت قطني ناعم للاستخدام اليومي.",
+      "inStock": true
+    },
+    {
+      "id": "p2",
+      "name_en": "Hoodie",
+      "name_ar": "هودي",
+      "price": 39.99,
+      "category": "apparel",
+      "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=800&q=80",
+      "description_en": "Warm and comfortable hoodie.",
+      "description_ar": "هودي دافئ ومريح.",
+      "inStock": true
+    },
+    {
+      "id": "p3",
+      "name_en": "Jeans",
+      "name_ar": "بنطال جينز",
+      "price": 49.99,
+      "category": "apparel",
+      "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=800&q=80",
+      "description_en": "Classic blue denim jeans.",
+      "description_ar": "بنطال جينز أزرق كلاسيك.",
+      "inStock": true
+    },
+    {
+      "id": "p4",
+      "name_en": "Jacket",
+      "name_ar": "جاكيت",
+      "price": 79.99,
+      "category": "apparel",
+      "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80",
+      "description_en": "Lightweight modern jacket.",
+      "description_ar": "جاكيت خفيف بتصميم عصري.",
+      "inStock": false
+    },
+    {
+      "id": "p5",
+      "name_en": "Sneakers",
+      "name_ar": "حذاء رياضي",
+      "price": 59.99,
+      "category": "apparel",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+      "description_en": "Comfortable daily sneakers.",
+      "description_ar": "حذاء رياضي مريح للاستخدام اليومي.",
+      "inStock": true
+    },
+    {
+      "id": "p6",
+      "name_en": "Smartphone",
+      "name_ar": "هاتف ذكي",
+      "price": 699.99,
+      "category": "electronics",
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80",
+      "description_en": "High-performance smartphone.",
+      "description_ar": "هاتف ذكي عالي الأداء.",
+      "inStock": true
+    },
+    {
+      "id": "p7",
+      "name_en": "Wireless Headphones",
+      "name_ar": "سماعة لاسلكية",
+      "price": 129.99,
+      "category": "electronics",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80",
+      "description_en": "Noise-cancelling headphones.",
+      "description_ar": "سماعة عازلة للضوضاء.",
+      "inStock": true
+    },
+    {
+      "id": "p8",
+      "name_en": "Smart Watch",
+      "name_ar": "ساعة ذكية",
+      "price": 199.99,
+      "category": "electronics",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80",
+      "description_en": "Track your daily activity.",
+      "description_ar": "تتبع نشاطك اليومي.",
+      "inStock": true
+    },
+    {
+      "id": "p9",
+      "name_en": "Laptop",
+      "name_ar": "حاسوب محمول",
+      "price": 999.99,
+      "category": "electronics",
+      "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=80",
+      "description_en": "Powerful laptop for work.",
+      "description_ar": "حاسوب محمول قوي للعمل.",
+      "inStock": false
+    },
+    {
+      "id": "p10",
+      "name_en": "Bluetooth Speaker",
+      "name_ar": "مكبر صوت",
+      "price": 89.99,
+      "category": "electronics",
+      "image": "https://images.unsplash.com/photo-1608156639585-34a0a56ee6c9?auto=format&fit=crop&w=800&q=80",
+      "description_en": "Portable Bluetooth speaker.",
+      "description_ar": "مكبر صوت بلوتوث محمول.",
+      "inStock": true
+    },
+    {
+      "id": "p11",
+      "name_en": "Sofa",
+      "name_ar": "أريكة",
+      "price": 499.99,
+      "category": "home",
+      "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80",
+      "description_en": "Comfortable modern sofa.",
+      "description_ar": "أريكة مريحة بتصميم عصري.",
+      "inStock": true
+    },
+    {
+      "id": "p12",
+      "name_en": "Table Lamp",
+      "name_ar": "مصباح طاولة",
+      "price": 39.99,
+      "category": "home",
+      "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=80",
+      "description_en": "Minimalist table lamp.",
+      "description_ar": "مصباح طاولة بتصميم بسيط.",
+      "inStock": true
+    },
+    {
+      "id": "p13",
+      "name_en": "Coffee Table",
+      "name_ar": "طاولة قهوة",
+      "price": 149.99,
+      "category": "home",
+      "image": "https://images.unsplash.com/photo-1533090161767-e6ffed986c88?auto=format&fit=crop&w=800&q=80",
+      "description_en": "Wooden coffee table.",
+      "description_ar": "طاولة قهوة خشبية.",
+      "inStock": true
+    },
+    {
+      "id": "p14",
+      "name_en": "Wall Clock",
+      "name_ar": "ساعة حائط",
+      "price": 29.99,
+      "category": "home",
+      "image": "https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c?auto=format&fit=crop&w=800&q=80",
+      "description_en": "Modern wall clock.",
+      "description_ar": "ساعة حائط عصرية.",
+      "inStock": true
+    },
+    {
+      "id": "p15",
+      "name_en": "Bookshelf",
+      "name_ar": "مكتبة",
+      "price": 199.99,
+      "category": "home",
+      "image": "https://images.unsplash.com/photo-1594620302200-9a762244a156?auto=format&fit=crop&w=800&q=80",
+      "description_en": "Spacious bookshelf.",
+      "description_ar": "مكتبة واسعة.",
+      "inStock": false
+    },
+    {
+      "id": "p16",
+      "name_en": "Face Cream",
+      "name_ar": "كريم وجه",
+      "price": 24.99,
+      "category": "beauty",
+      "image": "https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=800&q=80",
+      "description_en": "Hydrating face cream.",
+      "description_ar": "كريم مرطب للوجه.",
+      "inStock": true
+    },
+    {
+      "id": "p17",
+      "name_en": "Perfume",
+      "name_ar": "عطر",
+      "price": 59.99,
+      "category": "beauty",
+      "image": "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=800&q=80",
+      "description_en": "Long-lasting fragrance.",
+      "description_ar": "عطر يدوم طويلاً.",
+      "inStock": true
+    },
+    {
+      "id": "p18",
+      "name_en": "Lipstick",
+      "name_ar": "أحمر شفاه",
+      "price": 14.99,
+      "category": "beauty",
+      "image": "https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?auto=format&fit=crop&w=800&q=80",
+      "description_en": "Matte finish lipstick.",
+      "description_ar": "أحمر شفاه بلمسة مطفية.",
+      "inStock": true
+    },
+    {
+      "id": "p19",
+      "name_en": "Hair Dryer",
+      "name_ar": "مجفف شعر",
+      "price": 49.99,
+      "category": "beauty",
+      "image": "https://images.unsplash.com/photo-1522338242992-e1a54906a8da?auto=format&fit=crop&w=800&q=80",
+      "description_en": "Fast drying hair dryer.",
+      "description_ar": "مجفف شعر سريع.",
+      "inStock": true
+    },
+    {
+      "id": "p20",
+      "name_en": "Makeup Kit",
+      "name_ar": "طقم مكياج",
+      "price": 79.99,
+      "category": "beauty",
+      "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=80",
+      "description_en": "Complete makeup kit.",
+      "description_ar": "طقم مكياج متكامل.",
+      "inStock": false
+    },
+    {
+      "id": "p21",
+      "name_en": "Football",
+      "name_ar": "كرة قدم",
+      "price": 24.99,
+      "category": "sports",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=800&q=80",
+      "description_en": "Professional football.",
+      "description_ar": "كرة قدم احترافية.",
+      "inStock": true
+    },
+    {
+      "id": "p22",
+      "name_en": "Tennis Racket",
+      "name_ar": "مضرب تنس",
+      "price": 89.99,
+      "category": "sports",
+      "image": "https://images.unsplash.com/photo-1622279457486-62dcc4a4bd13?auto=format&fit=crop&w=800&q=80",
+      "description_en": "Lightweight tennis racket.",
+      "description_ar": "مضرب تنس خفيف.",
+      "inStock": true
+    },
+    {
+      "id": "p23",
+      "name_en": "Yoga Mat",
+      "name_ar": "سجادة يوغا",
+      "price": 29.99,
+      "category": "sports",
+      "image": "https://images.unsplash.com/photo-1592432678016-e910b452f9a2?auto=format&fit=crop&w=800&q=80",
+      "description_en": "Non-slip yoga mat.",
+      "description_ar": "سجادة يوغا مانعة للانزلاق.",
+      "inStock": true
+    },
+    {
+      "id": "p24",
+      "name_en": "Dumbbells",
+      "name_ar": "أثقال",
+      "price": 59.99,
+      "category": "sports",
+      "image": "https://images.unsplash.com/photo-1586401100295-7a8096fd231a?auto=format&fit=crop&w=800&q=80",
+      "description_en": "Adjustable dumbbells.",
+      "description_ar": "أثقال قابلة للتعديل.",
+      "inStock": true
+    },
+    {
+      "id": "p25",
+      "name_en": "Running Shoes",
+      "name_ar": "حذاء جري",
+      "price": 99.99,
+      "category": "sports",
+      "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=800&q=80",
+      "description_en": "Lightweight running shoes.",
+      "description_ar": "حذاء جري خفيف.",
+      "inStock": false
+    },
+    {
+      "id": "p26",
+      "name_en": "Novel Book",
+      "name_ar": "رواية",
+      "price": 14.99,
+      "category": "books",
+      "image": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=800&q=80",
+      "description_en": "Bestselling novel.",
+      "description_ar": "رواية من الأكثر مبيعاً.",
+      "inStock": true
+    },
+    {
+      "id": "p27",
+      "name_en": "Programming Book",
+      "name_ar": "كتاب برمجة",
+      "price": 39.99,
+      "category": "books",
+      "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=800&q=80",
+      "description_en": "Learn modern programming.",
+      "description_ar": "تعلم البرمجة الحديثة.",
+      "inStock": true
+    },
+    {
+      "id": "p28",
+      "name_en": "History Book",
+      "name_ar": "كتاب تاريخ",
+      "price": 24.99,
+      "category": "books",
+      "image": "https://images.unsplash.com/photo-1461360226052-6e3284732d60?auto=format&fit=crop&w=800&q=80",
+      "description_en": "World history overview.",
+      "description_ar": "نظرة عامة على تاريخ العالم.",
+      "inStock": true
+    },
+    {
+      "id": "p29",
+      "name_en": "Children Book",
+      "name_ar": "كتاب أطفال",
+      "price": 9.99,
+      "category": "books",
+      "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=80",
+      "description_en": "Illustrated children book.",
+      "description_ar": "كتاب أطفال مصور.",
+      "inStock": true
+    },
+    {
+      "id": "p30",
+      "name_en": "Self Development Book",
+      "name_ar": "كتاب تطوير ذات",
+      "price": 19.99,
+      "category": "books",
+      "image": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=80",
+      "description_en": "Improve your mindset.",
+      "description_ar": "طور طريقة تفكيرك.",
+      "inStock": false
+    }
+  ],
+  "users": [
+    {
+      "id": "9dde",
+      "name": "mohamed",
+      "email": "elnagar@gmail.com",
+      "password": "123"
+    }
+  ]
+}
