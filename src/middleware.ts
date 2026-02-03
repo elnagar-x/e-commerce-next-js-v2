@@ -1,24 +1,51 @@
-import { NextResponse } from "next/server";
-import type { NextRequest } from "next/server";
+import createMiddleware from "next-intl/middleware";
+import { routing } from "./i18n/routing";
+import { NextRequest, NextResponse } from "next/server";
 
-export function middleware(request: NextRequest) {
-  const token = request.cookies.get("auth-token");
+const intlMiddleware = createMiddleware(routing);
+
+export default function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
+  const token = request.cookies.get("auth-token");
 
-  const isPublicPath =
-    pathname === "/" || pathname === "/login" || pathname === "/signup";
-
-  if (!isPublicPath && !token) {
-    return NextResponse.redirect(new URL("/signup", request.url));
+  // Skip middleware logic for API routes entirely
+  if (pathname.startsWith("/api")) {
+    return NextResponse.next();
   }
 
-  if (token && (pathname === "/login" || pathname === "/signup")) {
-    return NextResponse.redirect(new URL("/", request.url));
+  // Check if current path is an auth page (matches /en/login, /ar/signup, /login, etc.)
+  const isAuthPage = pathname.match(/\/(login|signup)$/);
+
+  // Check if current path is the landing page
+  const isRoot = pathname === "/" || pathname === "/en" || pathname === "/ar";
+
+  // Extract locale for redirects
+  const locale = pathname.split("/")[1] || "en";
+
+  // 1. Redirect logged-in users away from Login/Signup
+  if (token && isAuthPage) {
+    return NextResponse.redirect(new URL(`/${locale}/products`, request.url));
   }
 
-  return NextResponse.next();
+  // 2. Redirect unauthenticated users to Signup (if not on a public page)
+  if (!token && !isRoot && !isAuthPage) {
+    // Avoid redirecting static files (images, etc)
+    if (!pathname.includes(".")) {
+      return NextResponse.redirect(new URL(`/${locale}/signup`, request.url));
+    }
+  }
+
+  return intlMiddleware(request);
 }
 
 export const config = {
-  matcher: ["/((?!api|_next/static|_next/image|favicon.ico).*)"],
+  // This matcher tells Next.js where to run the middleware
+  matcher: [
+    // Match the root
+    "/",
+    // Match localized paths
+    "/(ar|en)/:path*",
+    // Exclude API, static files, and internal Next.js paths
+    "/((?!api|_next/static|_next/image|favicon.ico|.*\\..*).*)",
+  ],
 };

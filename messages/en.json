@@ -1,0 +1,156 @@
+{
+  "category": {
+    "all": "All",
+    "electronics": "Electronics",
+    "apparel": "Apparel",
+    "home": "Home",
+    "beauty": "Beauty",
+    "sports": "Sports",
+    "books": "Books"
+  },
+
+  "footer": {
+    "rights": "© 2025 All rights reserved",
+    "pages": "Pages",
+    "company": "Company",
+    "home": "Home",
+    "products": "Products",
+    "cart": "Cart",
+    "about": "About"
+  },
+
+  "products": {
+    "viewAll": "View All Products",
+    "backToProducts": "Back to Products",
+    "inStock": "In Stock",
+    "outOfStock": "Out of Stock"
+  },
+
+  "productDetails": {
+    "addToCart": "Add to Cart",
+    "freeDelivery": "Free Delivery",
+    "ordersOver": "Orders over $100",
+    "easyReturns": "Easy Returns",
+    "returnsWindow": "30-day window",
+    "securePayment": "Secure Payment",
+    "sslEncrypted": "SSL Encrypted"
+  },
+
+  "cart": {
+    "title": "Cart",
+    "shipping": "Shipping",
+    "payment": "Payment",
+    "yourCart": "Your Cart",
+    "items": " Items",
+    "empty": "Your cart is currently empty.",
+    "continueToShipping": "Continue to Shipping",
+    "orderSummary": "Order Summary",
+    "subtotal": "Subtotal",
+    "subtotalValue": "0",
+    "estimatedShipping": "Estimated Shipping",
+    "calculatedNextStep": "Calculated at next step",
+    "tax": "Tax",
+    "total": "Total",
+    "includingVat": "Including VAT",
+    "freeShippingNotice": "Free shipping on orders over $100! Add more items to qualify",
+
+    "paymentStep": {
+      "title": "Payment Method",
+
+      "shippingTo": "Shipping To:",
+
+      "methods": {
+        "card": "Credit Card",
+        "paypal": "PayPal",
+        "cod": "Cash on Delivery"
+      },
+
+      "buttons": {
+        "back": "Back",
+        "placeOrder": "Place Order"
+      }
+    }
+  },
+
+  "shippingForm": {
+    "title": "Shipping Address",
+
+    "fields": {
+      "fullName": "Full Name",
+      "email": "Email Address",
+      "address": "Street Address",
+      "city": "City",
+      "postalCode": "Postal Code"
+    },
+
+    "buttons": {
+      "back": "Back",
+      "continue": "Continue to Payment"
+    },
+
+    "validation": {
+      "fullNameRequired": "Full name is required",
+      "emailInvalid": "Please enter a valid email address",
+      "addressRequired": "Street address is required",
+      "cityRequired": "City is required",
+      "postalCodeRequired": "Postal code is required"
+    }
+  },
+
+  "aboutPage": {
+    "title": "About Us",
+    "description": "E-Commerce is a demo online shopping platform built using modern web technologies. The goal of this project is to demonstrate clean architecture, accessibility, SEO best practices, and multi-language support using Next.js.",
+
+    "sitemapTitle": "Website Sitemap",
+    "sitemapLinks": {
+      "home": "Home",
+      "products": "Products",
+      "cart": "Cart",
+      "login": "Login",
+      "signup": "Signup"
+    },
+
+    "locationTitle": "Our Location",
+    "locationDescription": "This project represents a fictional business location used for demonstration purposes.",
+    "locationDetails": {
+      "storeName": "E-Commerce Demo Store",
+      "address": "Cairo, Egypt",
+      "email": "Email: support@ecommerce-demo.com",
+      "phone": "Phone: +20 100 000 0000"
+    }
+  },
+  "metaData": {
+    "metaTitle": "E-commerce",
+    "description": "E-commerce for silling "
+  },
+  "signupPage": {
+    "sigupTitle": "Create Account",
+    "loginTitle": "LogIn to Shop",
+
+    "fields": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "password": "Password"
+    },
+
+    "buttons": {
+      "submit": "Sign Up",
+      "login": "Log In"
+    },
+
+    "footer": {
+      "haveAccount": "Already have an account?",
+      "login": "Login"
+    },
+
+    "errors": {
+      "failed": "Registration failed. Please try again."
+    }
+  },
+  "sort":{
+    "title": "sort by:",
+    "newest": "Newest",
+    "lowtohigh": "Price: Low To High",
+    "hihtolow": "Price: High To Low"
+  }
+}

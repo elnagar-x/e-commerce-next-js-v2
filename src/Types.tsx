@@ -23,12 +23,18 @@ export interface AuthContextType {
   signup: (userData: userType) => Promise<void>;
 }
 
-export const addressSchema = z.object({
-  fullName: z.string().min(3, "Full name must be at least 3 characters"),
-  email: z.string().email("Please enter a valid email address"),
-  address: z.string().min(5, "Please enter a complete street address"),
-  city: z.string().min(2, "City is required"),
-  postalCode: z.string().min(3, "Invalid postal code"),
-});
 
-export type AddressFormData = z.infer<typeof addressSchema>;
+export const createAddressSchema = (t: (key: string) => string) =>
+  z.object({
+    fullName: z.string().min(3, t("validation.fullNameRequired")),
+
+    email: z.string().email(t("validation.emailInvalid")),
+
+    address: z.string().min(5, t("validation.addressRequired")),
+
+    city: z.string().min(2, t("validation.cityRequired")),
+
+    postalCode: z.string().min(3, t("validation.postalCodeRequired")),
+  });
+
+export type AddressFormData = z.infer<ReturnType<typeof createAddressSchema>>;

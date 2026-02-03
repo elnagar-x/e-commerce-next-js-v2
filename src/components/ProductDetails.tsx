@@ -10,10 +10,19 @@ import {
   RefreshCw,
 } from "lucide-react";
 import Link from "next/link";
-import { useCart } from "@/app/context/cartContext";
+import { useCart } from "@/app/[locale]/context/cartContext";
+import { useLocale, useTranslations } from "next-intl";
 
 export default function ProductDetails({ product }: { product: productType }) {
+    const locale = useLocale(); // Returns 'en' or 'ar'
+  
+    // We dynamically pick the keys: name_en/name_ar and description_en/description_ar
+    const productName = locale === "ar" ? product.name_ar : product.name_en;
+    const productDesc = locale === "ar" ? product.description_ar : product.description_en;
   const { addToCart } = useCart();
+
+  const t1 = useTranslations("products");
+  const t2 = useTranslations("productDetails");
 
   return (
     <div className="max-w-7xl mx-auto px-4 py-8 md:py-16">
@@ -22,7 +31,7 @@ export default function ProductDetails({ product }: { product: productType }) {
         className="inline-flex items-center text-sm text-gray-500 hover:text-blue-500 hover:underline mb-8 transition-colors"
       >
         <ArrowLeft size={16} className="mr-2" />
-        Back to products
+        {t1("backToProducts")}
       </Link>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
@@ -42,7 +51,7 @@ export default function ProductDetails({ product }: { product: productType }) {
               {product.category}
             </span>
             <h1 className="text-3xl md:text-4xl font-extrabold text-gray-900 mt-2">
-              {product.name_en}
+              {productName}
             </h1>
           </div>
 
@@ -63,7 +72,7 @@ export default function ProductDetails({ product }: { product: productType }) {
             <h3 className="text-sm font-bold uppercase text-gray-900 mb-2">
               Description
             </h3>
-            <p>{product.description_en}</p>
+            <p>{productDesc}</p>
           </div>
 
           <div className="flex flex-col sm:flex-row gap-4 mb-10">
@@ -73,7 +82,7 @@ export default function ProductDetails({ product }: { product: productType }) {
               className="flex-1 bg-black text-white h-14 rounded-xl font-bold flex items-center justify-center gap-2 hover:bg-gray-800 disabled:bg-gray-300 disabled:cursor-not-allowed transition-all shadow-lg"
             >
               <ShoppingCart size={20} />
-              Add to Cart
+              {t2("addToCart")}
             </button>
           </div>
 
@@ -81,25 +90,29 @@ export default function ProductDetails({ product }: { product: productType }) {
             <div className="flex flex-col items-center text-center p-2">
               <Truck size={24} className="text-gray-400 mb-2" />
               <span className="text-xs font-bold text-gray-800">
-                Free Delivery
+                {t2("freeDelivery")}
               </span>
               <span className="text-[10px] text-gray-500">
-                Orders over $100
+                {t2("ordersOver")}
               </span>
             </div>
             <div className="flex flex-col items-center text-center p-2">
               <RefreshCw size={24} className="text-gray-400 mb-2" />
               <span className="text-xs font-bold text-gray-800">
-                Easy Returns
+                {t2("easyReturns")}
               </span>
-              <span className="text-[10px] text-gray-500">30-day window</span>
+              <span className="text-[10px] text-gray-500">
+                {t2("returnsWindow")}
+              </span>
             </div>
             <div className="flex flex-col items-center text-center p-2">
               <ShieldCheck size={24} className="text-gray-400 mb-2" />
               <span className="text-xs font-bold text-gray-800">
-                Secure Payment
+                {t2("securePayment")}
               </span>
-              <span className="text-[10px] text-gray-500">SSL Encrypted</span>
+              <span className="text-[10px] text-gray-500">
+                {t2("sslEncrypted")}
+              </span>
             </div>
           </div>
         </div>

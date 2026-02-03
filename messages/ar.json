@@ -1,0 +1,159 @@
+{
+  "category": {
+    "all": "الكل",
+    "electronics": "إلكترونيات",
+    "apparel": "ملابس",
+    "home": "المنزل",
+    "beauty": "الجمال",
+    "sports": "رياضة",
+    "books": "كتب"
+  },
+
+  "footer": {
+    "rights": "© 2025 جميع الحقوق محفوظة",
+    "pages": "الصفحات",
+    "company": "الشركة",
+    "home": "الرئيسية",
+    "products": "المنتجات",
+    "cart": "السلة",
+    "about": "من نحن"
+  },
+
+  "products": {
+    "viewAll": "عرض جميع المنتجات",
+    "backToProducts": "العودة إلى المنتجات",
+    "inStock": "متوفر",
+    "outOfStock": "غير متوفر"
+  },
+
+  "productDetails": {
+    "addToCart": "أضف إلى السلة",
+    "freeDelivery": "توصيل مجاني",
+    "ordersOver": "للطلبات فوق 100$",
+    "easyReturns": "إرجاع سهل",
+    "returnsWindow": "خلال 30 يوم",
+    "securePayment": "دفع آمن",
+    "sslEncrypted": "مشفر بتقنية SSL"
+  },
+
+  "cart": {
+    "title": "السلة",
+    "shipping": "الشحن",
+    "payment": "الدفع",
+    "yourCart": "سلتك",
+    "items": "عنصر",
+    "empty": "سلتك فارغة حالياً.",
+    "continueToShipping": "المتابعة إلى الشحن",
+    "orderSummary": "ملخص الطلب",
+    "subtotal": "المجموع الفرعي",
+    "subtotalValue": "0",
+    "estimatedShipping": "الشحن المتوقع",
+    "calculatedNextStep": "سيتم الحساب في الخطوة التالية",
+    "tax": "الضريبة",
+    "total": "الإجمالي",
+    "includingVat": "شامل ضريبة القيمة المضافة",
+    "freeShippingNotice": "شحن مجاني للطلبات فوق 100$! أضف المزيد من المنتجات للاستفادة",
+
+    "paymentStep": {
+      "title": "طريقة الدفع",
+
+      "shippingTo": "الشحن إلى:",
+
+      "methods": {
+        "card": "بطاقة ائتمان",
+        "paypal": "باي بال",
+        "cod": "الدفع عند الاستلام"
+      },
+
+      "buttons": {
+        "back": "رجوع",
+        "placeOrder": "إتمام الطلب"
+      }
+    }
+  },
+  "shippingForm": {
+    "title": "عنوان الشحن",
+
+    "fields": {
+      "fullName": "الاسم الكامل",
+      "email": "البريد الإلكتروني",
+      "address": "عنوان الشارع",
+      "city": "المدينة",
+      "postalCode": "الرمز البريدي"
+    },
+
+    "buttons": {
+      "back": "رجوع",
+      "continue": "المتابعة إلى الدفع"
+    },
+
+    "validation": {
+      "fullNameRequired": "الاسم الكامل مطلوب",
+      "emailInvalid": "يرجى إدخال بريد إلكتروني صحيح",
+      "addressRequired": "عنوان الشارع مطلوب",
+      "cityRequired": "المدينة مطلوبة",
+      "postalCodeRequired": "الرمز البريدي مطلوب"
+    }
+  },
+
+  "aboutPage": {
+    "title": "معلومات عنا",
+    "description": "إي-كوميرس هو منصة تسوق تجريبية عبر الإنترنت تم بناؤها باستخدام تقنيات الويب الحديثة. يهدف هذا المشروع إلى عرض بنية نظيفة، وإمكانية الوصول، وأفضل ممارسات تحسين محركات البحث، ودعم متعدد اللغات باستخدام Next.js.",
+
+    "sitemapTitle": "خريطة الموقع",
+    "sitemapLinks": {
+      "home": "الرئيسية",
+      "products": "المنتجات",
+      "cart": "السلة",
+      "login": "تسجيل الدخول",
+      "signup": "إنشاء حساب"
+    },
+
+    "locationTitle": "موقعنا",
+    "locationDescription": "يمثل هذا المشروع موقع عمل خيالي يُستخدم لأغراض العرض والتوضيح.",
+    "locationDetails": {
+      "storeName": "متجر إي-كوميرس التجريبي",
+      "address": "القاهرة، مصر",
+      "email": "البريد الإلكتروني: support@ecommerce-demo.com",
+      "phone": "الهاتف: +20 100 000 0000"
+    }
+  },
+  "metaData": {
+    "metaTitle": "اي-كومرس",
+    "description": "موقع لبيع المنتجات "
+  },
+
+  "signupPage": {
+    "sigupTitle": "إنشاء حساب",
+    "loginTitle": "تسجيل الدخول الى المتجر",
+
+    "fields": {
+      "name": "الاسم الكامل",
+      "email": "البريد الإلكتروني",
+      "password": "كلمة المرور"
+    },
+
+    "buttons": {
+      "submit": "إنشاء الحساب",
+      "login": "تسجيل الدخول"
+    },
+
+    "footer": {
+      "haveAccount": "لديك حساب بالفعل؟",
+      "login": "تسجيل الدخول"
+    },
+
+    "errors": {
+      "failed": "فشل التسجيل. حاول مرة أخرى."
+    }
+  },
+  "sort": {
+    "title":"ترتيب حسب",
+    "newest": "الجديد",
+    "lowtohigh": "السعر من الأقل للأعلى",
+    "hihtolow": "السعر من الأعلى للأقل"
+  },
+  "languages":{
+    
+  }
+}

@@ -18,15 +18,26 @@ interface CartContextType {
 const CartContext = createContext<CartContextType | undefined>(undefined);
 
 export const CartProvider = ({ children }: { children: React.ReactNode }) => {
-  const [cart, setCart] = useState<CartItem[]>([]);
+  const [cart, setCart] = useState<CartItem[]>(() => {
+    // load cart from localStorage on first render
+    if (typeof window !== "undefined") {
+      const savedCart = localStorage.getItem("cart");
+      if (savedCart) {
+        try {
+          return JSON.parse(savedCart);
+        } catch (e) {
+          console.error("Failed to parse cart from localStorage:", e);
+        }
+      }
+    }
+    return [];
+  });
 
+  // persist cart to localStorage whenever it changes
   useEffect(() => {
-    const savedCart = localStorage.getItem("cart");
-    if (savedCart) setCart(JSON.parse(savedCart));
-  }, []);
-
-  useEffect(() => {
-    localStorage.setItem("cart", JSON.stringify(cart));
+    if (typeof window !== "undefined") {
+      localStorage.setItem("cart", JSON.stringify(cart));
+    }
   }, [cart]);
 
   const addToCart = (product: productType) => {
@@ -36,7 +47,7 @@ export const CartProvider = ({ children }: { children: React.ReactNode }) => {
         return prevCart.map((item) =>
           item.id === product.id
             ? { ...item, quantity: item.quantity + 1 }
-            : item
+            : item,
         );
       }
       return [...prevCart, { ...product, quantity: 1 }];
@@ -54,14 +65,14 @@ export const CartProvider = ({ children }: { children: React.ReactNode }) => {
       prevCart.map((item) =>
         item.id === productId
           ? { ...item, quantity: Math.max(1, item.quantity + amount) }
-          : item
-      )
+          : item,
+      ),
     );
   };
 
   const totalPrice = cart.reduce(
     (acc, item) => acc + item.price * item.quantity,
-    0
+    0,
   );
 
   return (

@@ -1,12 +1,21 @@
 "use client";
-import { useCart } from "@/app/context/cartContext";
+import { useCart } from "@/app/[locale]/context/cartContext";
+// import { useCart } from "@/app/context/cartContext";
 import { productType } from "@/Types";
 import { ShoppingCart } from "lucide-react";
+import { useLocale, useTranslations } from "next-intl";
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
 
 export default function ProductCard({ product }: { product: productType }) {
+  const t = useTranslations("");
+  const locale = useLocale(); // Returns 'en' or 'ar'
+
+  // We dynamically pick the keys: name_en/name_ar and description_en/description_ar
+  const productName = locale === "ar" ? product.name_ar : product.name_en;
+  const productDesc = locale === "ar" ? product.description_ar : product.description_en;
+
   const { addToCart } = useCart();
   return (
     <div className="group bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden flex flex-col hover:shadow-md transition-all duration-300 w-full sm:w-75 h-96">
@@ -28,7 +37,7 @@ export default function ProductCard({ product }: { product: productType }) {
                 : "bg-red-500/80 text-white"
             }`}
           >
-            {product.inStock ? "In Stock" : "Sold Out"}
+            {product.inStock ? t("products.inStock") : t("products.outOfStock")}
           </span>
         </div>
       </Link>
@@ -39,13 +48,11 @@ export default function ProductCard({ product }: { product: productType }) {
             {product.category}
           </span>
           <h3 className="text-lg font-bold text-gray-600 line-clamp-1 group-hover:text-gray-800 transition-colors">
-            {product.name_en}
+            {productName}
           </h3>
         </div>
 
-        <p className="text-sm text-gray-500 line-clamp-2 mb-4">
-          {product.description_en}
-        </p>
+        <p className="text-sm text-gray-500 line-clamp-2 mb-4">{productDesc}</p>
 
         <div className="mt-auto flex items-center justify-between border-t pt-4">
           <div>

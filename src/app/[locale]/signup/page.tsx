@@ -1,10 +1,14 @@
 "use client";
-import { useAuth } from "@/app/context/AuthContext";
-import { useRouter } from "next/navigation";
-import Link from "next/link";
+import { useAuth } from "@/app/[locale]/context/AuthContext";
+// import { useRouter } from "next/navigation";
 import React, { useState } from "react";
+import { useTranslations } from "next-intl";
+import Link from "next/link";
+import { useRouter } from "@/i18n/routing";
 
 export default function SignupPage() {
+  const t = useTranslations("signupPage");
+
   const { signup } = useAuth();
   const router = useRouter();
   const [formData, setFormData] = useState({
@@ -30,19 +34,19 @@ export default function SignupPage() {
         className="bg-white p-8 rounded-2xl shadow-sm border w-full max-w-md"
       >
         <h1 className="text-2xl font-bold mb-6 text-center text-sky-900">
-          Create Account
+          {t("sigupTitle")}
         </h1>
         <div className="space-y-4">
           <input
             type="text"
-            placeholder="Full Name"
+            placeholder={t("fields.name")}
             required
             className="w-full p-3 border rounded-lg outline-none focus:border-sky-500"
             onChange={(e) => setFormData({ ...formData, name: e.target.value })}
           />
           <input
             type="email"
-            placeholder="Email Address"
+            placeholder={t("fields.email")}
             required
             className="w-full p-3 border rounded-lg outline-none focus:border-sky-500"
             onChange={(e) =>
@@ -51,7 +55,7 @@ export default function SignupPage() {
           />
           <input
             type="password"
-            placeholder="Password"
+            placeholder={t("fields.password")}
             required
             className="w-full p-3 border rounded-lg outline-none focus:border-sky-500"
             onChange={(e) =>
@@ -59,16 +63,16 @@ export default function SignupPage() {
             }
           />
           <button className="w-full bg-sky-900 text-white p-3 rounded-lg font-bold hover:bg-sky-800 transition">
-            Sign Up
+            {t("buttons.submit")}
           </button>
         </div>
         <p className="mt-4 text-center text-sm text-gray-600">
-          Already have an account?{" "}
+          {t("footer.haveAccount")}
           <Link
             href="/login"
             className="text-sky-600 font-bold hover:underline"
           >
-            Login
+            {t("footer.login")}
           </Link>
         </p>
       </form>

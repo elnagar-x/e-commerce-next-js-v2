@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import createNextIntlPlugin from "next-intl/plugin";
 
 const nextConfig: NextConfig = {
   images: {
@@ -10,5 +11,6 @@ const nextConfig: NextConfig = {
     ],
   },
 };
+const WithNextIntl = createNextIntlPlugin();
 
-export default nextConfig;
+export default WithNextIntl(nextConfig);
