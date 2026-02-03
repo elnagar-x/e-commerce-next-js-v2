@@ -1,6 +1,6 @@
 "use client";
 import { useAuth } from "@/app/[locale]/context/AuthContext";
-// import { useRouter } from "next/navigation";
+
 import React, { useState } from "react";
 import { useTranslations } from "next-intl";
 import Link from "next/link";
@@ -21,7 +21,7 @@ export default function SignupPage() {
     e.preventDefault();
     try {
       await signup(formData);
-      router.push("/products"); 
+      router.push("/products");
     } catch (err) {
       alert("Registration failed. Please try again.");
     }

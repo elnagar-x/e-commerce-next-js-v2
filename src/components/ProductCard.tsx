@@ -1,6 +1,6 @@
 "use client";
 import { useCart } from "@/app/[locale]/context/cartContext";
-// import { useCart } from "@/app/context/cartContext";
+
 import { productType } from "@/Types";
 import { ShoppingCart } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
@@ -10,11 +10,11 @@ import React from "react";
 
 export default function ProductCard({ product }: { product: productType }) {
   const t = useTranslations("");
-  const locale = useLocale(); // Returns 'en' or 'ar'
+  const locale = useLocale();
 
-  // We dynamically pick the keys: name_en/name_ar and description_en/description_ar
   const productName = locale === "ar" ? product.name_ar : product.name_en;
-  const productDesc = locale === "ar" ? product.description_ar : product.description_en;
+  const productDesc =
+    locale === "ar" ? product.description_ar : product.description_en;
 
   const { addToCart } = useCart();
   return (

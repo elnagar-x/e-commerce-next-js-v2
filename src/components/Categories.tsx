@@ -3,7 +3,7 @@ import React from "react";
 import { Book, Cable, Home, Shirt, Tally4, Trophy, Venus } from "lucide-react";
 import { useSearchParams } from "next/navigation";
 import { useTranslations } from "next-intl";
-// Use the i18n routing to keep the /en or /ar prefix when navigating
+
 import { useRouter, usePathname } from "@/i18n/routing";
 
 const categories = [
@@ -17,7 +17,6 @@ const categories = [
 ];
 
 export default function Categories() {
-  // 1. Initialize translation hook for the "category" object in your messages
   const t = useTranslations("category");
 
   const searchParams = useSearchParams();
@@ -29,11 +28,11 @@ export default function Categories() {
   function handleChange(value: string) {
     const params = new URLSearchParams(searchParams);
     if (value === "all") {
-      params.delete("category"); // Clean URL if 'all' is selected
+      params.delete("category");
     } else {
       params.set("category", value);
     }
-    // router.push here automatically keeps the current locale prefix
+
     router.push(`${pathName}?${params.toString()}`);
   }
 
@@ -60,7 +59,6 @@ export default function Categories() {
                   {cat.icon}
                 </span>
                 <span className="text-sm font-semibold">
-                  {/* 2. Use the slug as the key for your translation */}
                   {t(cat.slug)}
                 </span>
               </button>

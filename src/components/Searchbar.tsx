@@ -1,8 +1,6 @@
 import React from "react";
 
 export default function Searchbar() {
- // 'Auth' matches the key in en.json
-
   return (
     <>
       <input

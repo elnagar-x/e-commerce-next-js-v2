@@ -3,18 +3,16 @@ import { getTranslations } from "next-intl/server";
 import Link from "next/link";
 import React from "react";
 
-// 1. Generate Dynamic Metadata (Translated)
 export async function generateMetadata({ params: { locale } }) {
   const t = await getTranslations({ locale, namespace: "metaData" });
 
   return {
-    title: t("metaTitle"), // Make sure to add "metaTitle" to your JSON
+    title: t("metaTitle"),
     description: t("description"),
   };
 }
 
 export default function AboutPage() {
-  // 2. useTranslations works directly in Server Components
   const t = useTranslations("aboutPage");
 
   return (

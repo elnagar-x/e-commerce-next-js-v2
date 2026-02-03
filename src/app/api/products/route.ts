@@ -9,7 +9,7 @@ export async function GET() {
     const data = JSON.parse(fileContents);
     return NextResponse.json(data.products);
   } catch (error) {
-    console.error("ROUTE ERROR:", error); // Check your VS Code Terminal for this!
+    console.error("ROUTE ERROR:", error);
     return NextResponse.json({ error: "Failed to read data" }, { status: 500 });
   }
 }

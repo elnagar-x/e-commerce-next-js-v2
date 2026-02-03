@@ -16,11 +16,7 @@ import { useLocale } from "next-intl";
 import { useTranslations } from "use-intl";
 
 export default function CartPage() {
-  const locale = useLocale(); // Returns 'en' or 'ar'
-
-  // // We dynamically pick the keys: name_en/name_ar and description_en/description_ar
-  // const productName = locale === "ar" ? product.name_ar : product.name_en;
-  // const productDesc = locale === "ar" ? product.description_ar : product.description_en;
+  const locale = useLocale();
 
   const t = useTranslations("cart");
 

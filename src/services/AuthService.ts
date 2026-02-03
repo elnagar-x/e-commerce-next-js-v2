@@ -1,5 +1,4 @@
-// @/services/AuthService.ts
-const API_URL = "/api/users"; // This points to app/api/users/route.ts
+const API_URL = "/api/users";
 
 export async function registerUser(userData: any) {
   const response = await fetch(API_URL, {

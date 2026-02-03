@@ -7,12 +7,10 @@ import {
 import { Metadata } from "next";
 import React from "react";
 
-// Define the Props type properly
 type Props = {
   searchParams: Promise<{ category?: string; sort?: string }>;
 };
 
-// ADDED: Dynamic Metadata for SEO
 export async function generateMetadata({
   searchParams,
 }: Props): Promise<Metadata> {
@@ -26,7 +24,6 @@ export async function generateMetadata({
 }
 
 export default async function Page({ searchParams }: Props) {
-  // Awaiting searchParams (Perfectly done in your original!)
   const { category = "all", sort } = await searchParams;
 
   let products =
@@ -34,7 +31,6 @@ export default async function Page({ searchParams }: Props) {
       ? await getAllProducts()
       : await getProductsByCategory(category);
 
-  // Sorting logic (Keep this as is, it's solid)
   if (sort === "price-asc") {
     products = [...products].sort((a, b) => a.price - b.price);
   } else if (sort === "price-desc") {

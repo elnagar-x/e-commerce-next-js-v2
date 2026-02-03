@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import "@/app/[locale]/globals.css";import Navbar from "@/components/Navbar";
+import "@/app/[locale]/globals.css";
+import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { AuthProvider } from "./context/AuthContext";
 import { CartProvider } from "./context/cartContext";
@@ -31,18 +32,14 @@ export default async function LocaleLayout({
   children: React.ReactNode;
   params: Promise<{ locale: string }>;
 }) {
-  // 1. Get the locale from params
   const { locale } = await params;
 
-  // 2. Validate the locale
   if (!routing.locales.includes(locale as any)) {
     notFound();
   }
 
-  // 3. Load translation messages for this specific language
   const messages = await getMessages();
 
-  // 4. Determine text direction
   const direction = locale === "ar" ? "rtl" : "ltr";
 
   return (
@@ -50,14 +47,12 @@ export default async function LocaleLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {/* We provide the messages to all Client Components here */}
         <NextIntlClientProvider messages={messages}>
           <AuthProvider>
             <CartProvider>
               <div className="mx-auto sm:max-w-xl md:max-w-2xl lg:max-w-4xl xl:max-w-6xl px-4">
                 <Navbar />
 
-                {/* min-h-screen ensures the footer stays at the bottom on short pages */}
                 <main className="min-h-screen">{children}</main>
 
                 <Footer />

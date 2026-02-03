@@ -14,7 +14,6 @@ export default function LocaleSwitcher() {
     const nextLocale = activeLocale === "en" ? "ar" : "en";
 
     startTransition(() => {
-      // router.replace handles the language prefix automatically!
       router.replace(pathname, { locale: nextLocale });
     });
   };

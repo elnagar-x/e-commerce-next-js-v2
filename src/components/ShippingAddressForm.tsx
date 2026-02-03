@@ -3,7 +3,7 @@ import React from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { AddressFormData, createAddressSchema } from "@/Types";
-import { useTranslations } from "next-intl"; // 1. Import hook
+import { useTranslations } from "next-intl";
 
 interface ShippingFormProps {
   onNext: (data: AddressFormData) => void;
@@ -11,7 +11,6 @@ interface ShippingFormProps {
 }
 
 export default function ShippingForm({ onNext, onBack }: ShippingFormProps) {
-  // 2. Initialize the translation hook
   const t = useTranslations("shippingForm");
 
   const {
@@ -32,7 +31,7 @@ export default function ShippingForm({ onNext, onBack }: ShippingFormProps) {
         <div className="flex flex-col gap-1">
           <input
             {...register("fullName")}
-            placeholder={t("fields.fullName")} // 4. Translate Placeholders
+            placeholder={t("fields.fullName")}
             className={`p-3 border rounded-lg w-full ${
               errors.fullName ? "border-red-500" : "border-gray-200"
             }`}

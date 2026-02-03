@@ -1,6 +1,6 @@
 import { Home } from "lucide-react";
 import Image from "next/image";
-// import Link from "next/link";
+
 import React from "react";
 import Searchbar from "./Searchbar";
 import ShoppingCartIcon from "./ShoppingCartIcon";

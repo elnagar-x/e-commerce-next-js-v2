@@ -14,11 +14,11 @@ import { useCart } from "@/app/[locale]/context/cartContext";
 import { useLocale, useTranslations } from "next-intl";
 
 export default function ProductDetails({ product }: { product: productType }) {
-    const locale = useLocale(); // Returns 'en' or 'ar'
-  
-    // We dynamically pick the keys: name_en/name_ar and description_en/description_ar
-    const productName = locale === "ar" ? product.name_ar : product.name_en;
-    const productDesc = locale === "ar" ? product.description_ar : product.description_en;
+  const locale = useLocale();
+
+  const productName = locale === "ar" ? product.name_ar : product.name_en;
+  const productDesc =
+    locale === "ar" ? product.description_ar : product.description_en;
   const { addToCart } = useCart();
 
   const t1 = useTranslations("products");
